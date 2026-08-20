@@ -1,0 +1,41 @@
+{
+  "name": "atian-desktop-company",
+  "version": "0.3.0",
+  "private": true,
+  "description": "阿甜的桌面一人公司：AI 小员工常驻、随机行动并支持主动收摊的互动桌宠。",
+  "main": "company-main.js",
+  "scripts": {
+    "start": "node scripts/run-electron.js",
+    "demo": "node scripts/run-electron.js --demo",
+    "check": "node --check company-main.js && node --check company-preload.js && node --check company.js && node --check scripts/run-electron.js",
+    "pack:win": "electron-builder --win portable",
+    "pack:mac": "electron-builder --mac dir"
+  },
+  "devDependencies": {
+    "electron": "43.4.1",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "vip.atian.filecrusherpet",
+    "productName": "阿甜的桌面一人公司",
+    "files": [
+      "company-main.js",
+      "company-preload.js",
+      "company.html",
+      "company.css",
+      "company.js",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dir"
+      ],
+      "category": "public.app-category.entertainment"
+    }
+  }
+}

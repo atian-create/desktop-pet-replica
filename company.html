@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:;"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>阿甜的桌面一人公司</title>
+    <link rel="stylesheet" href="company.css" />
+  </head>
+  <body>
+    <main class="desktop" data-scene="ready">
+      <div class="night-glow"></div>
+
+      <section class="brand-lockup" aria-label="阿甜的桌面一人公司">
+        <span>阿甜的</span>
+        <strong>桌面一人公司</strong>
+      </section>
+
+      <section class="clock" aria-label="当前时间">
+        <strong>--:--</strong>
+        <span>小员工值班中</span>
+        <i>☾</i>
+      </section>
+
+      <section class="desktop-icons" aria-label="桌面文件">
+        <article class="desktop-icon folder">
+          <span class="icon-shape"></span>
+          <p>选题库</p>
+          <small>32 项</small>
+        </article>
+        <article class="desktop-icon document">
+          <span class="icon-shape">稿</span>
+          <p>脚本_改46版</p>
+          <small>最终.docx</small>
+        </article>
+        <article class="desktop-icon video">
+          <span class="icon-shape">▶</span>
+          <p>拍摄素材</p>
+          <small>B-roll.mov</small>
+        </article>
+        <article class="desktop-icon sheet">
+          <span class="icon-shape">表</span>
+          <p>发布平台清单</p>
+          <small>V3.xlsx</small>
+        </article>
+        <article class="desktop-icon psd">
+          <span class="icon-shape">封</span>
+          <p>封面备选</p>
+          <small>设计.psd</small>
+        </article>
+        <article class="desktop-icon note">
+          <span class="icon-shape">灵</span>
+          <p>灵感草稿</p>
+          <small>今晚.txt</small>
+        </article>
+      </section>
+
+      <section class="window-stack" aria-label="待关闭的工作窗口">
+        <article class="work-window window-back">
+          <header><i></i><i></i><i></i><span>脚本_改46版最终.docx</span><b>×</b></header>
+        </article>
+        <article class="work-window window-mid">
+          <header><i></i><i></i><i></i><span>剪辑_最终版.prproj</span><b>×</b></header>
+        </article>
+        <article class="work-window window-front">
+          <header><i></i><i></i><i></i><span>发布预览_平台1.html</span><b>×</b></header>
+          <div class="window-content">
+            <div class="thumbnail">☾</div>
+            <div class="copy-lines"><i></i><i></i><i></i></div>
+            <button>还在改</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="todo-note">
+        <h2>今日待办</h2>
+        <p class="done">拍摄</p>
+        <p class="done">剪辑</p>
+        <p class="done">封面</p>
+        <p class="done">发布</p>
+        <p>复盘</p>
+      </section>
+
+      <section class="draft-rail" aria-label="多平台内容草稿">
+        <h2>内容排期卡片</h2>
+        <article><i class="red"></i><strong>小红书</strong><span>封面＋文案</span><small>已完成</small></article>
+        <article><i class="blue"></i><strong>视频号</strong><span>拍摄剪辑</span><small>进行中</small></article>
+        <article><i class="pink"></i><strong>播客</strong><span>口播稿</span><small>已完成</small></article>
+        <article><i class="green"></i><strong>公众号</strong><span>选题＋大纲</span><small>已完成</small></article>
+      </section>
+
+      <section class="audio-track" aria-label="背景音频">
+        <button aria-label="播放">▶</button>
+        <span>灵感BGM_深夜创作伴侣.mp3</span>
+        <div class="wave" aria-hidden="true"></div>
+        <time>02:35 / 03:47</time>
+      </section>
+
+      <section class="archive-zone" aria-label="归档区域">
+        <div class="loose-files">
+          <span>灵感记录.txt</span>
+          <span>临时笔记.txt</span>
+          <span>素材收集.url</span>
+        </div>
+        <div class="archive-box">
+          <strong>已归档</strong>
+          <small>今晚不再打开</small>
+        </div>
+      </section>
+
+      <button class="shutdown-button" type="button">
+        <strong>今日收摊</strong>
+        <span>下班快乐 · 明天再见</span>
+      </button>
+
+      <section class="completion-card" aria-live="polite">
+        <p>今天已经做完</p>
+        <strong>7</strong>
+        <span>件事</span>
+        <small>已经很厉害了</small>
+      </section>
+
+      <section class="staff staff-closer" aria-label="关窗专员">
+        <img src="assets/staff-closer.png" alt="" />
+        <p>我先整理一下窗口。</p>
+      </section>
+
+      <section class="staff staff-lead" aria-label="收摊监督">
+        <img src="assets/staff-lead.png" alt="" />
+        <p>起来喝口水，老板。</p>
+      </section>
+
+      <section class="staff staff-archiver" aria-label="归档专员">
+        <img src="assets/staff-archiver.png" alt="" />
+        <p>这张卡片我来归位。</p>
+      </section>
+
+      <section class="staff staff-printer" aria-label="完成认证专员">
+        <img src="assets/staff-printer.png" alt="" />
+        <p>给刚做完的事盖个章。</p>
+      </section>
+
+      <div class="activity-toast" role="status" aria-live="polite">
+        <strong>AI 小员工已上班</strong>
+        <span>他们会偶尔做一点小事</span>
+      </div>
+
+      <div class="final-message" role="status">
+        <span>老板，</span>
+        <strong>该下班了</strong>
+      </div>
+
+      <div class="curtain" aria-hidden="true">
+        <p>今晚已收摊</p>
+        <span>任务没有消失，只是被安排到了明天。</span>
+      </div>
+
+      <nav class="demo-controls" aria-label="动画控制">
+        <button class="start-demo" type="button">让他们忙一下</button>
+        <button class="replay-demo" type="button">今日收摊</button>
+        <button class="close-demo" type="button" aria-label="关闭">×</button>
+      </nav>
+    </main>
+    <script src="company.js"></script>
+  </body>
+</html>
